@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piece of Agency</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background-color: #7bb6a3; color: #fff; line-height: 1.6; }
+    header { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; }
+    header img { width:180px; margin-bottom:20px; }
+    header h1 { font-size: 3rem; font-weight: 700; letter-spacing: 2px; }
+    header p { margin-top: 15px; font-size: 1.2rem; color: #eee; }
+    .btn { display: inline-block; margin: 10px; padding: 12px 25px; border-radius: 30px; text-decoration: none; font-weight: 500; transition: 0.3s; }
+    .btn-primary { background: #f4b400; color: #000; }
+    .btn-outline { border: 1px solid #f4b400; color: #f4b400; }
+    .btn:hover { transform: scale(1.05); }
+    section { padding: 80px 20px; text-align: center; }
+    .services, .portfolio { max-width: 1000px; margin: auto; }
+    .services h2, .portfolio h2, .contact h2 { margin-bottom: 40px; font-size: 2rem; }
+    .service-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+    .service-box { background: #1a1a1a; padding: 30px; border-radius: 20px; transition: 0.3s; }
+    .service-box:hover { background: #222; transform: translateY(-5px); }
+    .portfolio-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .contact-info { margin-top: 30px; }
+    .social-buttons a { margin: 10px; }
+    footer { padding: 20px; text-align: center; background: #111; color: #777; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Piece of Agency Logo">
+  <h1>Piece of Agency</h1>
+  <p>Packaging • Branding • Graphic Design • Logo Design</p>
+</header>
+
+<section class="services">
+  <h2>Our Services</h2>
+  <div class="service-items">
+    <div class="service-box">Custom Printed Packaging</div>
+    <div class="service-box">Brand Identity & Strategy</div>
+    <div class="service-box">Logo Design</div>
+    <div class="service-box">Marketing Materials & Graphic Design</div>
+  </div>
+</section>
+
+<section class="portfolio">
+  <h2>Our Work</h2>
+  <div class="portfolio-gallery">
+    <div>
+      <img src="project1.png" alt="Packaging Project" style="width:100%; border-radius:15px;">
+      <p style="margin-top:15px; font-size:1.1rem; color:#000; font-weight:500;">
+        Printed Packaging that speaks your brand.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <div class="social-buttons">
+    <a href="https://www.facebook.com/share/1DTQmKpNfy/" class="btn btn-outline">Facebook</a>
+    <a href="https://www.instagram.com/piece_of_agency/" class="btn btn-outline">Instagram</a>
+    <a href="https://www.linkedin.com/in/piece-of-agency" class="btn btn-outline">LinkedIn</a>
+  </div>
+  <div class="contact-info">
+    <p>Email: pieceofagency@gmail.com</p>
+    <p>Phone 1: +20 155 328 1637</p>
+    <p>Phone 2: +20 127 085 6385</p>
+    <p>Address: 9 El Montaza Street, Shubra Masr, Cairo, Egypt</p>
+    <p>
+      Location:
+      <a href="https://maps.app.goo.gl/v37S2frSiRZyxYt87" target="_blank" style="color:#000; text-decoration:underline;">
+        View on Google Maps
+      </a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Piece of Agency. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
